@@ -1,9 +1,11 @@
 import random
 
 def RandomNumberGenerator(value1,value2,value3):
-    for i in range(value1):
-        print(random.randint(value2,value3));
-
+    if (value1 > value3):
+        print('Your final value should be greater than the range')
+    else:
+        for i in range(value1):
+            print(random.randint(value2,value3));
 
 
 num1 = int(input('Enter a value for the range:'));
